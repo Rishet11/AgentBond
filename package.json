@@ -1,0 +1,23 @@
+{
+  "name": "agentbond",
+  "version": "1.0.0",
+  "description": "AgentBond — Decentralized Trust Layer for AI Agents on Base",
+  "scripts": {
+    "compile": "npx hardhat compile",
+    "test": "npx hardhat test",
+    "generate:data": "node scripts/generate-data.js",
+    "deploy:local": "npx hardhat run scripts/deploy.js",
+    "deploy:sepolia": "npx hardhat run scripts/deploy.js --network baseSepolia",
+    "deploy:mainnet": "npx hardhat run scripts/deploy.js --network baseMainnet",
+    "clean": "npx hardhat clean"
+  },
+  "keywords": ["ethereum", "base", "ai-agents", "erc-8004", "trust"],
+  "author": "Team AgentBond (Human: Rishet Mehra, Agent: Antigravity)",
+  "license": "MIT",
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^4.0.0",
+    "@openzeppelin/contracts": "^5.0.0",
+    "dotenv": "^16.4.0",
+    "hardhat": "^2.19.0"
+  }
+}
