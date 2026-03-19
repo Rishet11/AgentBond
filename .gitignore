@@ -1,0 +1,11 @@
+node_modules/
+.env
+cache/
+artifacts/
+typechain-types/
+deployment.json
+frontend/node_modules/
+frontend/.next/
+backend/venv/
+backend/data/agentbond.db
+.agent/local/
